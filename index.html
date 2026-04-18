@@ -1,0 +1,494 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <title>Clothing Store</title>
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+  <!-- CSS File -->
+  <link rel="stylesheet" href="styles.css">
+
+  <!-- Google Icons -->
+  <link href="https://fonts.googleapis.com/icon?family=Material+Icons" rel="stylesheet">
+</head>
+
+<body>
+
+<header>
+  <div class="navbar">
+    
+    <!-- LOGO -->
+<img width="200px" src="logo.png" alt="">
+
+    <!-- NAV LINKS -->
+    <ul class="nav-links" id="navLinks">
+      <li><a href="#">Home</a></li>
+      <li><a href="#">Shop</a></li>
+      <li><a href="#">New Arrivals</a></li>
+      <li><a href="#">Sale</a></li>
+      <li><a href="#">Contact</a></li>
+    </ul>
+
+    <!-- ICONS -->
+    <div class="icons">
+      <span class="material-icons">search</span>
+      <span class="material-icons">favorite</span>
+      <span class="material-icons">shopping_cart</span>
+      <span class="material-icons">person</span>
+    </div>
+
+    <!-- MOBILE MENU -->
+    <div class="menu-toggle" onclick="toggleMenu()">
+      ☰
+    </div>
+
+  </div>
+</header>
+
+<script>
+  function toggleMenu() {
+    document.getElementById("navLinks").classList.toggle("active");
+  }
+</script>
+
+</body>
+</html>
+<section class="hero">
+  <div class="hero-content">
+    <h1>Wear Your Style</h1>
+    <p>Discover premium fashion that defines your personality</p>
+    
+    <div class="hero-buttons">
+      <a href="#" class="btn primary">Shop Now</a>
+      <a href="#" class="btn secondary">Explore Collection</a>
+    </div>
+  </div>
+</section>
+<section class="categories">
+  <h2 class="section-title">Shop By Category</h2>
+
+  <div class="category-container">
+    
+    <div class="category-card">
+      <img src="https://images.unsplash.com/photo-1516826957135-700dedea698c" alt="Men">
+      <div class="overlay">
+        <h3>Men</h3>
+        <a href="#">Shop Now</a>
+      </div>
+    </div>
+
+    <div class="category-card">
+      <img src="t shirt.jpg" alt="Women">
+      <div class="overlay">
+        <h3>Women</h3>
+        <a href="#">Shop Now</a>
+      </div>
+    </div>
+
+    <div class="category-card">
+      <img src="https://images.unsplash.com/photo-1503341455253-b2e723bb3dbb" alt="Kids">
+      <div class="overlay">
+        <h3>Kids</h3>
+        <a href="#">Shop Now</a>
+      </div>
+    </div>
+
+    <div class="category-card">
+      <img src="https://images.unsplash.com/photo-1521572163474-6864f9cf17ab" alt="Custom T-Shirts">
+      <div class="overlay">
+        <h3>Custom</h3>
+        <a href="#">Shop Now</a>
+      </div>
+    </div>
+
+  </div>
+</section>
+<section class="featured-products">
+  <h2 class="section-title">Featured Products</h2>
+
+  <div class="products-container">
+
+    <!-- PRODUCT 1 -->
+    <div class="product-card">
+      <div class="product-image">
+        <img src="https://images.unsplash.com/photo-1523381210434-271e8be1f52b" alt="T-Shirt">
+      </div>
+      <div class="product-info">
+        <h3>Classic Black T-Shirt</h3>
+        <p class="price">₹499</p>
+        <button>Add to Cart</button>
+      </div>
+    </div>
+
+    <!-- PRODUCT 2 -->
+    <div class="product-card">
+      <div class="product-image">
+        <img src="https://images.unsplash.com/photo-1503341455253-b2e723bb3dbb" alt="T-Shirt">
+      </div>
+      <div class="product-info">
+        <h3>White Oversized Tee</h3>
+        <p class="price">₹699</p>
+        <button>Add to Cart</button>
+      </div>
+    </div>
+
+    <!-- PRODUCT 3 -->
+    <div class="product-card">
+      <div class="product-image">
+        <img src="https://images.unsplash.com/photo-1516826957135-700dedea698c" alt="T-Shirt">
+      </div>
+      <div class="product-info">
+        <h3>Printed Graphic Tee</h3>
+        <p class="price">₹799</p>
+        <button>Add to Cart</button>
+      </div>
+    </div>
+
+    <!-- PRODUCT 4 -->
+    <div class="product-card">
+      <div class="product-image">
+        <img src="cotton shirt.webp" alt="T-Shirt">
+      </div>
+      <div class="product-info">
+        <h3>Casual Cotton Shirt</h3>
+        <p class="price">₹999</p>
+        <button>Add to Cart</button>
+      </div>
+    </div>
+
+  </div>
+</section>
+<section class="new-arrivals">
+  <h2 class="section-title">New Arrivals</h2>
+
+  <div class="scroll-container">
+
+    <!-- PRODUCT -->
+    <div class="arrival-card">
+      <span class="tag">NEW</span>
+      <img src="https://images.unsplash.com/photo-1523381210434-271e8be1f52b" alt="">
+      <h3>Urban Black Tee</h3>
+      <p>₹599</p>
+    </div>
+
+    <div class="arrival-card">
+      <span class="tag hot">HOT</span>
+      <img src="https://images.unsplash.com/photo-1503341455253-b2e723bb3dbb" alt="">
+      <h3>Oversized Streetwear</h3>
+      <p>₹799</p>
+    </div>
+
+    <div class="arrival-card">
+      <span class="tag">NEW</span>
+      <img src="https://images.unsplash.com/photo-1516826957135-700dedea698c" alt="">
+      <h3>Graphic Printed Tee</h3>
+      <p>₹699</p>
+    </div>
+
+    <div class="arrival-card">
+      <span class="tag hot">TRENDING</span>
+      <img src="minimal white shirt.webp" alt="">
+      <h3>Minimal White Shirt</h3>
+      <p>₹999</p>
+    </div>
+
+    <div class="arrival-card">
+      <span class="tag">NEW</span>
+      <img src="https://images.unsplash.com/photo-1521572163474-6864f9cf17ab" alt="">
+      <h3>Casual Cotton Tee</h3>
+      <p>₹499</p>
+    </div>
+
+  </div>
+</section>
+<section class="promo-banner">
+  <div class="banner-content">
+    <h1>Flat 30% OFF</h1>
+    <p>On all T-Shirts & Streetwear Collection</p>
+    <a href="#" class="banner-btn">Shop Sale</a>
+  </div>
+</section>
+<section class="why-us">
+  <h2 class="section-title">Why Choose Us</h2>
+
+  <div class="why-container">
+
+    <div class="why-card">
+      <span class="material-icons">local_shipping</span>
+      <h3>Free Shipping</h3>
+      <p>Enjoy free delivery on all orders with no hidden charges.</p>
+    </div>
+
+    <div class="why-card">
+      <span class="material-icons">autorenew</span>
+      <h3>Easy Returns</h3>
+      <p>Hassle-free returns within 7 days of delivery.</p>
+    </div>
+
+    <div class="why-card">
+      <span class="material-icons">lock</span>
+      <h3>Secure Payment</h3>
+      <p>Your payments are 100% safe and secure with us.</p>
+    </div>
+
+    <div class="why-card">
+      <span class="material-icons">brush</span>
+      <h3>Custom Designs</h3>
+      <p>Create your own T-shirt with our customization options.</p>
+    </div>
+
+  </div>
+</section>
+<section class="custom-section">
+  <div class="custom-container">
+
+    <!-- LEFT CONTENT -->
+    <div class="custom-text">
+      <h2>Create Your Own T-Shirt</h2>
+      <p>Design your unique style with our custom T-shirt options. Add your text, upload your design, and choose your favorite colors.</p>
+      
+      <ul>
+        <li>✔ Upload Your Design</li>
+        <li>✔ Add Custom Text</li>
+        <li>✔ Choose Colors & Sizes</li>
+      </ul>
+
+      <a href="#" class="custom-btn">Start Customizing</a>
+    </div>
+
+    <!-- RIGHT IMAGE -->
+    <div class="custom-image">
+      <img src="https://images.unsplash.com/photo-1521572163474-6864f9cf17ab" alt="Custom T-Shirt">
+    </div>
+
+  </div>
+</section>
+<section class="testimonials">
+  <h2 class="section-title">What Our Customers Say</h2>
+
+  <div class="testimonials-container">
+
+    <!-- REVIEW 1 -->
+    <div class="testimonial-card">
+      <p class="review">
+        "Amazing quality! The fabric feels premium and delivery was super fast."
+      </p>
+      <h3>- Arun Kumar</h3>
+      <div class="stars">★★★★★</div>
+    </div>
+
+    <!-- REVIEW 2 -->
+    <div class="testimonial-card">
+      <p class="review">
+        "Loved the custom T-shirt feature! My design came out exactly how I wanted."
+      </p>
+      <h3>- Saranya</h3>
+      <div class="stars">★★★★★</div>
+    </div>
+
+    <!-- REVIEW 3 -->
+    <div class="testimonial-card">
+      <p class="review">
+        "Best clothing store online. Great style, affordable price, and easy returns."
+      </p>
+      <h3>- Praveen kumar</h3>
+      <div class="stars">★★★★★</div>
+    </div>
+
+  </div>
+</section>
+<section class="gallery">
+  <h2 class="section-title">Follow Us on Instagram</h2>
+  <p class="section-subtitle">@pr_clothing_company</p>
+
+  <div class="gallery-container">
+
+    <div class="gallery-item">
+      <img src="https://images.unsplash.com/photo-1523381210434-271e8be1f52b" alt="">
+      <div class="overlay">
+        <span>❤</span>
+      </div>
+    </div>
+
+    <div class="gallery-item">
+      <img src="https://images.unsplash.com/photo-1503341455253-b2e723bb3dbb" alt="">
+      <div class="overlay">
+        <span>❤</span>
+      </div>
+    </div>
+
+    <div class="gallery-item">
+      <img src="https://images.unsplash.com/photo-1516826957135-700dedea698c" alt="">
+      <div class="overlay">
+        <span>❤</span>
+      </div>
+    </div>
+
+    <div class="gallery-item">
+      <img src="cotton shirt.webp" alt="">
+      <div class="overlay">
+        <span>❤</span>
+      </div>
+    </div>
+
+    <div class="gallery-item">
+      <img src="https://images.unsplash.com/photo-1521572163474-6864f9cf17ab" alt="">
+      <div class="overlay">
+        <span>❤</span>
+      </div>
+    </div>
+
+    <div class="gallery-item">
+      <img src="https://images.unsplash.com/photo-1490481651871-ab68de25d43d" alt="">
+      <div class="overlay">
+        <span>❤</span>
+      </div>
+    </div>
+
+  </div>
+</section>
+<section class="newsletter">
+  <div class="newsletter-container">
+    
+    <h2>Subscribe to Our Newsletter</h2>
+    <p>Get 10% off on your first order and stay updated with latest trends.</p>
+
+    <form class="newsletter-form">
+      <input type="email" placeholder="Enter your email" required>
+      <button type="submit">Subscribe</button>
+    </form>
+
+  </div>
+</section>
+<footer class="footer">
+  <div class="footer-container">
+
+    <!-- BRAND -->
+    <div class="footer-col">
+      <img width="150px" src="logo.png" alt="">
+      <p>Your one-stop destination for trendy and customized clothing.</p>
+    </div>
+
+    <!-- QUICK LINKS -->
+    <div class="footer-col">
+      <h3>Quick Links</h3>
+      <ul>
+        <li><a href="#">Home</a></li>
+        <li><a href="#">Shop</a></li>
+        <li><a href="#">New Arrivals</a></li>
+        <li><a href="#">Sale</a></li>
+      </ul>
+    </div>
+
+    <!-- SUPPORT -->
+    <div class="footer-col">
+      <h3>Support</h3>
+      <ul>
+        <li><a href="#">Contact Us</a></li>
+        <li><a href="#">Returns</a></li>
+        <li><a href="#">Privacy Policy</a></li>
+        <li><a href="#">Terms & Conditions</a></li>
+      </ul>
+    </div>
+
+    <!-- CONTACT -->
+    <div class="footer-col">
+      <h3>Contact</h3>
+      <p>Email: arun638351@gmail.com</p>
+      <p>Phone: +91 78453 45542</p>
+      <p>Location: Coimbatore, Tamil Nadu, India</p>
+    </div>
+
+  </div>
+
+  <!-- SOCIAL -->
+  <div class="footer-bottom">
+    <div class="social-icons">
+      <span class="material-icons">facebook</span>
+      <span class="material-icons">instagram</span>
+      <span class="material-icons">twitter</span>
+    </div>
+    <p>© 2026 StyleHub. All rights reserved.</p>
+  </div>
+</footer>
+<!-- STICKY ADD TO CART -->
+<div class="sticky-cart">
+  <span>🔥 Trending: Black T-Shirt - ₹499</span>
+  <button>Add to Cart</button>
+</div>
+
+<!-- WHATSAPP FLOAT -->
+<a href="https://wa.me/917845345542" target="_blank" class="whatsapp-float">
+  💬
+</a>
+
+<!-- SCROLL TO TOP -->
+<button id="scrollTopBtn">↑</button>
+
+<script>
+  // SCROLL TO TOP BUTTON
+  const scrollBtn = document.getElementById("scrollTopBtn");
+
+  window.onscroll = function () {
+    if (document.documentElement.scrollTop > 300) {
+      scrollBtn.style.display = "block";
+    } else {
+      scrollBtn.style.display = "none";
+    }
+  };
+
+  scrollBtn.onclick = function () {
+    window.scrollTo({ top: 0, behavior: "smooth" });
+  };
+
+  // FADE-IN ANIMATION
+  const observer = new IntersectionObserver(entries => {
+    entries.forEach(entry => {
+      if (entry.isIntersecting) {
+        entry.target.classList.add("show");
+      }
+    });
+  });
+
+  document.querySelectorAll(".fade-in").forEach(el => {
+    observer.observe(el);
+  });
+</script>
+<section class="tech-stack">
+  <h2 class="section-title">Our Technology</h2>
+  <p class="section-subtitle">Built with modern tools for speed, security, and performance</p>
+
+  <div class="tech-container">
+
+    <div class="tech-card">
+      <h3>Frontend</h3>
+      <p>HTML, CSS, JavaScript, React</p>
+    </div>
+
+    <div class="tech-card">
+      <h3>UI Framework</h3>
+      <p>Tailwind CSS / Bootstrap</p>
+    </div>
+
+    <div class="tech-card">
+      <h3>Backend</h3>
+      <p>Node.js / Express</p>
+    </div>
+
+    <div class="tech-card">
+      <h3>Database</h3>
+      <p>MongoDB / Firebase</p>
+    </div>
+
+    <div class="tech-card">
+      <h3>Payments</h3>
+      <p>Razorpay / Stripe</p>
+    </div>
+
+    <div class="tech-card">
+      <h3>Hosting</h3>
+      <p>Vercel / Netlify</p>
+    </div>
+
+  </div>
+</section>
